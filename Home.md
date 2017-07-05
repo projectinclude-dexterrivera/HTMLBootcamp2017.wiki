@@ -1,1 +1,1 @@
-Welcome to the HTMLBootcamp2017 wiki!
+Welcome to our HTML bootcamp! Here you can find all of the lesson notes in case you missed a lesson, I went to fast, or you just want to review! Just click the lesson number you wish to see on the right! 
