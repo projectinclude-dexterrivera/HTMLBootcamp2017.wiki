@@ -1,4 +1,3 @@
-# Lesson 1 
 **Date**: Saturday, July 8, 2017  
 **Time**: 10:00 am - 12:00 pm  
 **Location**: York Woods Public Library, 1785 Finch Ave W, North York, ON M3N 1M6  
