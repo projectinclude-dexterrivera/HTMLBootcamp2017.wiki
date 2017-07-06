@@ -21,7 +21,7 @@ How do we write code? Computers only understand code written in a **language**. 
 ```
 The resulting website would look like this:  
 
-![](/screenshots/HelloWorld.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/master/screenshots/HelloWorld.png)
 
 If the code above looks scary and complicated, don't panic! The `h1` in the code means to make the text _Hello World!_ really big. You can also see the words `color: blue`, which must have something to do with making the text look blue! If you still don't understand don't worry, we will get in more detail later! 
 
