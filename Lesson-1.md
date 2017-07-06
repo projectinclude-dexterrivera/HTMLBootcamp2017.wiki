@@ -1,4 +1,3 @@
-# Lesson 1
 **Date**: Saturday, July 8, 2017  
 **Time**: 10:00 am - 12:00 pm  
 **Location**: York Woods Public Library, 1785 Finch Ave W, North York, ON M3N 1M6  
@@ -20,7 +19,7 @@ How do we write code? Computers only understand code written in a **language**. 
 ```
 The resulting website would look like this:  
 
-![](/screenshots/Lesson1/HelloWorld.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/master/screenshots/Lesson1/HelloWorld.png)
 
 If the code above looks scary and complicated, don't panic! The `h1` in the code means to make the text _Hello World!_ really big. You can also see the words `color: blue`, which must have something to do with making the text look blue! If you still don't understand don't worry, we will get in more detail later!
 
@@ -44,7 +43,7 @@ In order to make cool website, we need to write code in HTML and CSS. But what i
 
 Let's think of building a website like building a house! To build a house, we need to build the walls and roof. This is similar to HTML. HTML lets us put the text on the website. But just like a house without furniture, carpets or the walls painted, only HTML on a website looks boring. For example, this is how Facebook looks with only HTML:  
 
-![](/screenshots/Lesson1/FacebookNoCSS.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/master/screenshots/Lesson1/FacebookNoCSS.png)
 
 It looks very boring and unrecognizable! This is where CSS comes in! CSS is similar to all the furniture and carpets that we add to our house to make it look pretty! With CSS, we can make the page we see above look like how you normally see Facebook when you login!
 
@@ -61,7 +60,7 @@ To create our files, we will use a tool called [Thimble](https://thimble.mozilla
 
 You should arrive at the following screen below:
 
-![](/screenshots/Lesson1/Thimble.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/master/screenshots/Lesson1/Thimble.png)
 
 As you can see on the screen above, there are three main sections. In the left most section you will see all of the files that belong to your project. Just like I mentioned earlier, there is a file with the extension `.html`, where the computer will read all of the instructions we give it in code so that it can put what we want on our website.
 
@@ -106,7 +105,7 @@ In order to put _Hello World!_ on our website, we need to create a tag! In the e
 ```
 As you can see on your preview screen, the words "Hello World!" will appear as such:
 
-![](/screenshots/Lesson1/HelloWorld2.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/master/screenshots/Lesson1/HelloWorld2.png)
 
 Congrats, you just wrote your first program! 🎊🎉
 
@@ -133,7 +132,7 @@ Underneath the title of our website, let's add an introduction section where we 
 ```
 Put this code on line 2. Your page should now look like this:
 
-![](/screenshots/Lesson1/Introduction.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/master/screenshots/Lesson1/Introduction.png)
 
 Notice how the title "Introduction" appears on the line below "Hello World!". In HTML, the order in which the code appears is the order in which you see it on the website!
 
