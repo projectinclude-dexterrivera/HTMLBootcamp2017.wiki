@@ -7,6 +7,8 @@
   * What is coding?
   * Why learn coding?
   * What is web development?
+  * HTML, Tags, Elements, and Attributes
+  * Pushing our code to github
 
 ## What is coding?
 **Coding**, also know as **computer programming**, is just writing a set of instructions, or commands, that a computer will follow so you can get it to do what you want to do. 
@@ -18,7 +20,8 @@ How do we write code? Computers only understand code written in a **language**. 
 <h1 style="color: blue;">Hello World!</h1>
 ```
 The resulting website would look like this:  
-**place website image here**
+
+![](/screenshots/HelloWorld.png)
 
 If the code above looks scary and complicated, don't panic! The `h1` in the code means to make the text _Hello World!_ really big. You can also see the words `color: blue`, which must have something to do with making the text look blue! If you still don't understand don't worry, we will get in more detail later! 
 
@@ -47,3 +50,12 @@ Let's think of building a website like building a house! To build a house, we ne
 It looks very boring and unrecognizable! This is where CSS comes in! CSS is similar to all the furniture and carpets that we add to our house to make it look pretty! With CSS, we can make the page we see above look like how you normally see Facebook when you login! 
 
 There is also a third important language to make cool websites called **Javascript**. This is similar to all the appliances like the stove, furnace, toilets, etc. Javascript helps our website do cool things. Unfortunately, we will not have time to learn Javascript, but I encourage you to learn it on your own time after our bootcamp is over because you will need it if you want to build cool games like Angry Birds! 
+
+# HTML, Tags, Elements and Attributes
+As I said in the previous section, HTML is the like the walls and roof of our house we are trying to build.  This lesson on HTML may seem a bit boring and pointless, but bare with me because we need to learn HTML to build cool websites! 
+
+So I want to start building my website, where do I get started? As we talked about in the previous section on coding, we need to give the commands to the computer. But where do we give those commands? 
+
+We write our code, or list of commands, in a file with the extension `.html`. Just like if you have ever worked with Microsoft Word, those file names have extensions `.doc`. We need to create a file with an extension `.html`. 
+
+To create our files, we will use a tool called [Thimble](https://thimble.mozilla.org/en-US).  
