@@ -125,7 +125,7 @@ Remember that `h1` stands for "Header 1". Headers are used for titles to section
 <h6>Dexter Rivera's Website!</h6>
 ```
 
-### Paragraphs
+## Paragraphs
 Underneath the title of our website, let's add an introduction section where we can introduce a visitor to our website. I will add a title to the section using the `h2` tag, like so:
 ```html
 <h2>Introduction</h2>
