@@ -4,9 +4,20 @@
 **Instructor**: Dexter Rivera
 
 **What you will learn in this lesson**
-  * What is coding?
-  * Why learn coding?
-  * What is web development?
+  * [What is coding?](#what-is-coding)
+  * [Why learn coding?](#why-learn-coding)
+  * [What is web development?](#what-is-web-development)
+  * [How to use Thimble](#using-thimble-to-code)
+  * HTML:
+      * [Tags](#tags)
+      * [Hello World!](#hello-world)
+      * [Elements](#elements)
+      * [Paragraphs](#paragraphs)
+      * [Bold and Italics](#bold-and-italics)
+      * [Lists](#lists)
+      * [Images](#images)
+      * [Links](#links)
+  * [More resources](#learn-about-more-elements)
 
 ## What is coding?
 **Coding**, also know as **computer programming**, is just writing a set of instructions, or commands, that a computer will follow so you can get it to do what you want to do.
