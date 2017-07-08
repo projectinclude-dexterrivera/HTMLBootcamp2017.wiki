@@ -249,7 +249,7 @@ Your code should look something like this:
 <h2>Biography</h2>
 <!-- strong tag is used for bold, em for italics-->
 <p>My name is <em>Dexter Rivera</em>. I was born in the <strong>Philippines</strong> on <strong>December 20, 1997</strong>. I live in <strong>Markham, Ontario</strong> now. I am <strong>19</strong> years old. I currently go to school at the <strong>University of Toronto</strong> to study Engineering. </p>
-
+```
 ## Lists
 The next element we will learn about is lists. There are two types of lists, ordered lists and unordered lists. Unordered lists appear as bullet points like this:
 
