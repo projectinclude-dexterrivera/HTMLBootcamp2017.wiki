@@ -151,11 +151,11 @@ Play around with the colors and fonts and set your own color and font! You can e
 ## The Box Model
 We have a lot of sections in our website. Let's say we wanted to put these sections in boxes, like you see in Facebook:
 
-![](/screenshots/Lesson2/Sections.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson2/screenshots/Lesson2/Sections.png)
 
 To do this we must understand the **box model**. Let's take a look at this box with `Hello World` inside.
 
-![](/screenshots/Lesson2/HelloWorldBox.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson2/screenshots/Lesson2/HelloWorldBox.png)
 
 There are four main parts to the box model:
 
@@ -166,7 +166,7 @@ There are four main parts to the box model:
 
 This picture highlights each of the different parts of the box model.
 
-![](/screenshots/Lesson2/HelloWorldBoxColors.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson2/screenshots/Lesson2/HelloWorldBoxColors.png)
 
 The blue represents the **content**, the green part represents the **padding**, the light orange represents the **border** and the dark orange represents the **margin**.
 
@@ -379,7 +379,7 @@ No if we want to make this happen for all of our sections, all we need to do is 
 ### Challenge
 Instead of making the text below each title appear and reappear, let's just change the color of the box to be purple and the font color to be white, like this:
 
-![](/screenshots/Lesson2/hover.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson2/screenshots/Lesson2/hover.png)
 
 **Hint:**
 You need to set the background color purple and the font white when you hover over!
