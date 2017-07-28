@@ -17,12 +17,12 @@ This week I will leave you with some challenges to make sure you remember all th
 ## Challenge 1
 Move the photos section that you created in [last week's challenge 2](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/Lesson3.md#challenge-2) to the left side of your website, like this:
 
-![](/screenshots/Lesson4/PhotosOnTheLeft.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/screenshots/Lesson4/PhotosOnTheLeft.png)
 
 ## Challenge 2
 Instead of having an image for the background, make a banner for the top of your website and then a different background for the rest of your website like this:
 
-![](/screenshots/Lesson4/Banner.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/screenshots/Lesson4/Banner.png)
 
 This is a difficult challenge and requires a lot of code changes, so I will give hints below! Try this challenge without looking at the hints first!
 
@@ -79,6 +79,6 @@ For `.website`, change the background color or background image to something dif
 ## Challenge 3
 Take the title of your website and the text from the introduction and put it inside the banner. Then remove your introduction section. Your website should look like this:
 
-![](/screenshots/Lesson4/bannerText.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/screenshots/Lesson4/bannerText.png)
 
 You will need to know your margins and padding to make sure the text gets placed well inside the banner!
