@@ -44,7 +44,7 @@ On the left sidebar on semantic ui's home page, go under "Elements" and click "S
 
 Feel free to pick whichever segment you want! I will use a raised segment. I will click on the `<>` button beside the "Segment" title:
 
-![](/screenshots/Lesson3/Segment.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/Segment.png)
 
  and copy and paste the code right on top of my introduction:
 
@@ -97,7 +97,7 @@ We can also have multiple segments stacked together! Let's put the title of our 
 
 To do this, we need to look at the section titled `Raised Segments`. Click on the `<>` button to see the code for it.
 
-![](/screenshots/Lesson3/Segments.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/Segments.png)
 
 To use multiple segments stacked together, we need to add `<div class="ui raised segments"></div>` tags, then for every segment, we add a `<div class="ui segment"></div>` inside the `<div class="ui raised segments"></div>` tags. I will add one segment for the title of the introduction section and one segment for the paragraph:
 
@@ -120,7 +120,7 @@ Now on your website you can see that the title "Introduction" looks like it's in
 ### Changing colour of the segment
 We can also change the colour of the segment. Go to the section title "Colored" and go down to the part where it says "These colors can be inverted." Click on the `<>` button to see the code for it.
 
-![](/screenshots/Lesson3/SegmentColours.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/SegmentColours.png)
 
 Let's change the title segment to purple by change the class to `ui purple inverted segment`.
 
@@ -155,7 +155,7 @@ Change the rest of the boxes you currently have to ui segments! You can explore 
 ## Navbar
 Next we will get rid of our table of contents section and add a navbar instead, which most websites have. To do this we will go to the [menu section](https://semantic-ui.com/collections/menu.html) in semantic ui. We will scroll down to the section called "Variations" :
 
-![](/screenshots/Lesson3/Fixed.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/Fixed.png)
 
 We will click on the `<>` button right beside the "Fixed" title. This gives us the code for a navbar at the top of our website. We will copy only the `<div class="ui top fixed menu"> ... </div>` tags because we only want a navbar at the top of our website, not the bottom. We will place this at the top of our `<body></body>` tag:
 
@@ -244,7 +244,7 @@ We must finally add the `href` attribute to each `a` tag followed by the `#` and
 
 After putting the navbar in, you might see that the navbar overlaps with some of the content on your website like this:
 
-![](/screenshots/Lesson3/overlapping.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/overlapping.png)
 
 We can fix this by adding a top padding to the body section in our css:
 ```css
@@ -439,7 +439,7 @@ Note we can also add country flags by putting the name of the country and the wo
 ## Grid
 Let's say we wanted to make our website look like this:
 
-![](/screenshots/Lesson3/Grid.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/Grid.png)
 
 How would we do that?
 
@@ -609,7 +609,7 @@ If you can complete all of these challenge before coming to class next week, you
 ## Challenge 2
 Add a photos section to your website that looks like this:
 
-![](/screenshots/Lesson3/photos.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/photos.png)
 
 Hint: Go to the [image section](https://semantic-ui.com/elements/image.html) and look for "Groups".
 
@@ -618,7 +618,7 @@ Don't forget to add a Photos section to your navbar!
 ## Challenge 3
 Add a movies section to talk about recent movies you have seen! It should look like this:
 
-![](/screenshots/Lesson3/Movies.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/Movies.png)
 
 Hint: Go to the [item section](https://semantic-ui.com/views/item.html). For the stars, look at the icons section.
 
@@ -627,7 +627,7 @@ Don't forget to add a Movies section to your navbar!
 ## Challenge 4
 This one is tricky! Add a vertical menu on the right side of your website so you can share your website on social media! It should look like this:
 
-![](/screenshots/Lesson3/VeritcalMenu.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson3/screenshots/Lesson3/VeritcalMenu.png)
 
 Hint: First you need to change up your grid. You will need to add in another tag under the `<div class="ui grid"></div>` for the third column where the menu will go. Make sure that the three columns add up to 16!
 Then go to the [menu section](https://semantic-ui.com/collections/menu.html) and look for labeled icon menu. You will need to put the icons for facebook, instagram and twitter!
