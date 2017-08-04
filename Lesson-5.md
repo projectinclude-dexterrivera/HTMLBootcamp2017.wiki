@@ -17,7 +17,7 @@ Unfortunately I could not make it to this week's class. For this class, please g
 ## Challenge 1
 Implement a like and love button as shown in the picture below:
 
-![](/screenshots/Lesson5/likebutton.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/likebutton.png)
 
 Hint: [Buttons](https://semantic-ui.com/elements/button.html)
 
@@ -26,14 +26,14 @@ Also, on your card, put a list of the number of likes and loves that your websit
 ## Challenge 2
 For every section title, put the appropriate icon right beside the name of the title, like this:
 
-![](/screenshots/Lesson5/icons.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/icons.png)
 
 Hint: [Icons](https://semantic-ui.com/elements/icon.html)
 
 ## Challenge 3
 Create a friends sections on the right column of your website, like so:
 
-![](/screenshots/Lesson5/friends.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/friends.png)
 
 By now if you have done the other challenges, your website should be split into three columns. If you have the vertical menu of social media buttons, delete that we will move it somewhere else.
 
@@ -71,7 +71,7 @@ Now we can put this link wherever we want the video to be on our website! We can
 ## Challenge 5
 Add a "Check-In" section on your website. This section will show all of the cool places you have recently been to, like so:
 
-![](/screenshots/Lesson5/checkin.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/checkin.png)
 
 In this section you should show the name of the place, the address beside the red marker icon and a description of what you did there. You should also show a picture of the place too.
 
@@ -86,7 +86,7 @@ Then go to Thimble and click the green button beside the word "Files" and click 
 
 You should now have three files where one of the files is the new `script.js` you copied from github. It should look like this:
 
-![](/screenshots/Lesson5/threefiles.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/threefiles.png)
 
 Next go back to `index.html` and inside the `<head></head>` tags insert the following two tags:
 
@@ -111,11 +111,11 @@ This connects the code we have in `script.js` to the html file. We are now ready
 
 The first thing we need to do is find the coordinates of the place you put in the check in section. Go to [Google Maps](https://www.google.ca/maps) and search up the place you put in the Check In Section. Once the red marker appears over the place, put your mouse over the marker and right click and select "What's here?", like so:
 
-![](/screenshots/Lesson5/GoogleMaps.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/GoogleMaps.png)
 
 You should see the following box appear:
 
-![](/screenshots/Lesson5/latandlong.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/latandlong.png)
 
 Copy the two numbers at the bottom of the box. Those represent the latitude and longitude of the place you picked. Don't worry if you do not know what latitude and longitude means.
 
@@ -129,7 +129,7 @@ Finally, we can put the map on our website by putting in
 
 anywhere on our website. Place the map right below the text you made in the check in section, like so:
 
-![](/screenshots/Lesson5/map.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/map.png)
 
 You can see that since I picked the Rogers Centre for the place I checked In, the red marker is pointing over the Rogers Centre on Google Map.
 
@@ -146,7 +146,7 @@ in the `style.css` file. Now you have a Google Map on your website!
 ## Challenge 7
 This last challenge will be tricky. For the final challenge, add a footer to the bottom of your page like so:
 
-![](/screenshots/Lesson5/footer.png)
+![](https://github.com/projectinclude-dexterrivera/HTMLBootcamp2017/blob/Lesson5/screenshots/Lesson5/footer.png)
 
 Footers are commonly found a lot in websites. Adding this footer is very similar to the banner that you did in the previous challenge!
 
